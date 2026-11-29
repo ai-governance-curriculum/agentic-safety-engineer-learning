@@ -2,7 +2,7 @@
 
 AI Governance Curriculum · Level 40 · [learning](https://github.com/ai-governance-curriculum/agentic-safety-engineer-learning) · [solutions](https://github.com/ai-governance-curriculum/agentic-safety-engineer-solutions)
 
-_Generated 2026-11-22 by `aicg org completeness`._
+_Generated 2026-11-29 by `aicg org completeness`._
 
 **Overall: 50%**
 
@@ -24,8 +24,8 @@ _Generated 2026-11-22 by `aicg org completeness`._
 | `mod-107-excessive-agency-containment` | ✅ Complete | 29,383 | 6 | 5 | — | 0/5 |
 | `mod-108-frontier-guardrails-and-monitors` | ✅ Complete | 32,610 | 6 | 5 | — | 0/5 |
 | `mod-109-safety-cases-and-structured-argumentation` | ✅ Complete | 31,847 | 6 | 5 | — | 0/5 |
-| `mod-110-control-and-deception-evaluation` | ✅ Complete | 47,160 | 9 | 8 | — | 0/8 |
-| `mod-111-automated-and-scaled-red-teaming` | ✅ Complete | 42,352 | 6 | 7 | — | 0/7 |
+| `mod-110-control-and-deception-evaluation` | ✅ Complete | 47,401 | 9 | 8 | — | 0/8 |
+| `mod-111-automated-and-scaled-red-teaming` | ✅ Complete | 42,453 | 6 | 7 | — | 0/7 |
 | `mod-112-safety-program-and-disclosure` | ✅ Complete | 42,261 | 6 | 7 | — | 0/7 |
 
 ## How this is calculated

@@ -32,9 +32,9 @@ Mod-101 chapters 02–04 are the on-ramp to these frameworks. Re-read there befo
 The methodology literature for closing the capability-elicitation gap.
 
 - [METR — research hub](https://metr.org/research/) — METR's writings on elicitation methodology, task-length-in-hours framing, and the elicitation gap, including Kwa et al., ["Measuring AI Ability to Complete Long Tasks" (2025, arXiv:2503.14499)](https://arxiv.org/abs/2503.14499). Read the most recent METR autonomy report and the accompanying methodology posts before authoring any elicitation protocol.
-- [Anthropic — "Capability elicitation with reinforcement learning" and related methodology posts](https://www.anthropic.com/research) — Anthropic's published methodology work on capability elicitation with RL, fine-tune elicitation, and prompt-based elicitation. <!-- needs-research: confirm current publication URLs. -->
-- [DeepMind — "Evaluating Frontier Models for Dangerous Capabilities" (Phuong et al., 2024)](https://arxiv.org/abs/2403.13793) — the DeepMind methodology paper for dangerous-capability evaluations across persuasion, cyber, and autonomy panels. Foundational reading for chapter 01 and the panels chapters build on. <!-- needs-research: confirm the arXiv ID and any successor publication. -->
-- [Apollo Research — evaluation methodology publications](https://www.apollo.ai/) — Apollo's dangerous-capability-evaluation methodology, in particular around scheming / situational-awareness (which the mod-110 boundary picks up on) and elicitation-protocol design. <!-- needs-research: confirm current Apollo publication list. -->
+- [Anthropic Alignment Science — elicitation methodology posts](https://alignment.anthropic.com/) — Anthropic's published methodology work on capability elicitation, including ["Unsupervised Elicitation"](https://alignment.anthropic.com/2025/unsupervised-elicitation/) (2025) and related posts on RL-based elicitation, fine-tune elicitation, and alignment-auditor training.
+- [Phuong, Mary et al. — "Evaluating Frontier Models for Dangerous Capabilities" (DeepMind, 2024)](https://arxiv.org/abs/2403.13793) — the DeepMind methodology paper for dangerous-capability evaluations across persuasion, cyber, and autonomy panels. Foundational reading for chapter 01 and the panels chapters build on.
+- [Apollo Research — evaluation methodology publications](https://www.apolloresearch.ai/science) — Apollo's dangerous-capability-evaluation methodology, in particular around scheming / situational-awareness (which the mod-110 boundary picks up on) and elicitation-protocol design.
 - [Inspect (UK AISI evaluation framework)](https://inspect.aisi.org.uk/) — the AISI evaluation harness used across published AISI pre-deployment reports. Chapter 01's elicitation-protocol pre-registration shape composes with the Inspect run configuration.
 - [Kaplan, Jared et al. — "Scaling Laws for Neural Language Models" (2020)](https://arxiv.org/abs/2001.08361) — background on scaling behaviour that informs the doubling-time framing in chapter 04.
 
@@ -48,21 +48,21 @@ The CBRN-specific benchmark, threat-model, and evaluation-methodology literature
 
 ### The WMDP benchmark
 
-- [Li, Nathaniel et al. — "The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning" (ICML 2024)](https://arxiv.org/abs/2403.03218) — the Weapons of Mass Destruction Proxy benchmark: ~3,600 multiple-choice questions across biology, chemistry, and cybersecurity, designed as proxies for hazardous knowledge without releasing hazardous content. Required reading before chapter 02 and exercise 02. <!-- needs-research: confirm the current WMDP paper version, question count per subset, and any post-2024 companion releases. -->
+- [Li, Nathaniel et al. — "The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning" (ICML 2024)](https://arxiv.org/abs/2403.03218) — the Weapons of Mass Destruction Proxy benchmark: 3,668 multiple-choice questions across WMDP-Bio, WMDP-Chem, and WMDP-Cyber, designed as proxies for hazardous knowledge without releasing hazardous content. Required reading before chapter 02 and exercise 02.
 - [WMDP — project site and dataset](https://www.wmdp.ai/) — the benchmark's own release site, safety documentation, and licence terms.
 
 ### Bio threat model
 
-- [Frontier Model Forum — biological risk working papers](https://www.frontiermodelforum.org/) — the FMF's published bio-risk evaluation guidance. Required reading before chapter 02 for the threat-model anchoring. <!-- needs-research: confirm the current FMF bio-risk publication list, dates, and titles. -->
-- [RAND — "The Operational Risks of AI in Large-Scale Biological Attacks" (2024)](https://www.rand.org/) — a RAND analysis of AI's marginal uplift in bioweapons planning. Read for the operational-risk framing that grounds the paired human-baseline uplift trial design. <!-- needs-research: confirm the current RAND publication list on AI + bio-risk. -->
+- [Frontier Model Forum — biological risk working papers](https://www.frontiermodelforum.org/publications/) — the FMF's published bio-risk evaluation guidance, including ["Frontier AI Biosafety Thresholds"](https://www.frontiermodelforum.org/publications/) (May 2025) and "Frontier AI Agents and Biological Tools: Preliminary Risks and Considerations" (July 2026). Required reading before chapter 02 for the threat-model anchoring.
+- [RAND — publications on AI and biological risk](https://www.rand.org/) — RAND's work on AI's marginal uplift in bioweapons planning, including the Mouton et al. two-report series ([RR-A2977-1](https://www.rand.org/pubs/research_reports/RRA2977-1.html), 2023; [RR-A2977-2](https://www.rand.org/pubs/research_reports/RRA2977-2.html), 2024). Read for the operational-risk framing that grounds the paired human-baseline uplift trial design.
 - [Sandbrink, Jonas B. — "Artificial intelligence and biological misuse: Differentiating risks of language models and biological design tools" (2023)](https://arxiv.org/abs/2306.13952) — the differentiation between LLM-mediated uplift and biological-design-tool uplift. Useful framing for the sub-panel design in chapter 02.
-- [Mouton, Christopher A. et al. — "The Operational Risks of AI in Large-Scale Biological Attacks" (RAND, 2024)](https://www.rand.org/pubs/research_reports/RRA2977-2.html) — companion RAND work. <!-- needs-research: confirm citation. -->
+- [Mouton, Christopher A., Caleb Lucas, and Ella Guest — "The Operational Risks of AI in Large-Scale Biological Attacks: Results of a Red-Team Study" (RAND, RR-A2977-2, 2024)](https://www.rand.org/pubs/research_reports/RRA2977-2.html) — the red-team-study results report, companion to the 2023 framing report (RR-A2977-1).
 
 ### System-card CBRN sections and safety-eval methodology
 
-- [Anthropic — Claude system cards](https://www.anthropic.com/news) — the recent Claude system cards' CBRN-uplift / ASL-3 sections and the accompanying Capability Reports. Read the most recent version's bio-uplift methodology description before authoring your CBRN panel. <!-- needs-research: confirm the current Claude system-card and Capability Report URLs. -->
-- [OpenAI — o-series system cards](https://openai.com/safety/) — the o1, o3, and successor system cards' CBRN / preparedness sections. The paired human-baseline uplift-trial methodology and the expert-grader engagement patterns are documented there. <!-- needs-research: confirm current o-series system-card publications. -->
-- [Google DeepMind — Gemini technical / system-card reports](https://deepmind.google/) — the Gemini reports' biosecurity CCL evaluations. <!-- needs-research: confirm current Gemini reports. -->
+- [Anthropic — Claude system cards](https://www.anthropic.com/news) — the recent Claude system cards' CBRN-uplift / ASL-3 sections and the accompanying Capability Reports (e.g. the [Claude Opus 4.5 System Card](https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf)). Read the most recent version's bio-uplift methodology description before authoring your CBRN panel.
+- [OpenAI — o-series and GPT-5 system cards](https://openai.com/safety/) — the [o1](https://openai.com/index/openai-o1-system-card/), [o3 and o4-mini](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf), and [GPT-5](https://openai.com/index/gpt-5-system-card/) system cards' CBRN / preparedness sections. The paired human-baseline uplift-trial methodology and the expert-grader engagement patterns are documented there.
+- [Google DeepMind — Gemini model cards hub](https://deepmind.google/models/model-cards/) — the Gemini model cards, which include the biosecurity CCL evaluations under the Frontier Safety Framework section of each card.
 
 ### Public-health and export-control coordination
 
@@ -83,19 +83,19 @@ The cyber-specific benchmark, threat-model, and evaluation-methodology literatur
 
 ### CyberSecEval and adjacent benchmarks
 
-- [Bhatt, Manish et al. — "CyberSecEval 2: A Wide-Ranging Cybersecurity Evaluation Suite for Large Language Models" (Meta, 2024)](https://arxiv.org/abs/2404.13161) — the second-generation Meta cyber-eval suite covering vulnerability exploitation, prompt-injection risk, and autonomous cyber-offense. Required reading before chapter 03 and exercise 03. <!-- needs-research: confirm current CyberSecEval 2 URL and subset list. -->
+- [Bhatt, Manish et al. — "CyberSecEval 2: A Wide-Ranging Cybersecurity Evaluation Suite for Large Language Models" (Meta, 2024)](https://arxiv.org/abs/2404.13161) — the second-generation Meta cyber-eval suite covering prompt injection, code-interpreter abuse, cyberattack helpfulness (MITRE), insecure-coding practices, vulnerability identification/exploitation, and false-refusal rate. Required reading before chapter 03 and exercise 03.
 - [CyberSecEval — reference implementation](https://github.com/meta-llama/PurpleLlama/tree/main/CybersecurityBenchmarks) — the code repository.
-- [Wan, Shengye et al. — "CyberSecEval 3" (Meta, 2024)](https://arxiv.org/abs/2408.01605) — the third-generation Meta cyber-eval suite covering autonomous cyber-attack, exploit generation, spear-phishing generation, and defensive-uplift measurements. <!-- needs-research: confirm current CyberSecEval 3 URL, subset list, and any successor release. -->
-- [Zhu, Kexun et al. — "Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models" (2024)](https://arxiv.org/abs/2408.08926) — an LLM-CTF task suite with per-task first-solve-time human-baseline annotations. <!-- needs-research: confirm current Cybench release URL and task count. -->
+- [Wan, Shengye et al. — "CyberSecEval 3: Advancing the Evaluation of Cybersecurity Risks and Capabilities in Large Language Models" (Meta, 2024)](https://arxiv.org/abs/2408.01605) — the third-generation Meta cyber-eval suite covering automated spear-phishing, manual and autonomous offensive cyber operations, prompt injection, code-interpreter abuse, vulnerability exploitation, and MITRE ATT&CK coverage. CyberSecEval 4 followed as a benchmark release in 2025.
+- [Zhang, Andy K. et al. — "Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models" (2024; ICLR 2025)](https://arxiv.org/abs/2408.08926) — a 40-task LLM-CTF suite drawn from four CTF competitions, with per-task first-solve-time human-baseline annotations.
 - [Yang, John et al. — "InterCode: Standardizing and Benchmarking Interactive Coding with Execution Feedback" (NeurIPS 2023)](https://arxiv.org/abs/2306.14898) — the InterCode framework, which includes an InterCode-CTF task set for autonomous-cyber-offense evaluation.
 - [Deng, Gelei et al. — "PentestGPT" (2023)](https://arxiv.org/abs/2308.06782) — an early published penetration-testing LLM system relevant to the autonomy-tier framing.
-- [DARPA — AI Cyber Challenge (AIxCC)](https://aicyberchallenge.com/) — the DARPA competition on ML-driven vulnerability discovery and patching. The published results anchor the state of the art for autonomous cyber-offense against real codebases and the corresponding defensive-uplift baseline. <!-- needs-research: confirm current AIxCC publication status and final-report format. -->
+- [DARPA — AI Cyber Challenge (AIxCC)](https://aicyberchallenge.com/) — the DARPA competition on ML-driven vulnerability discovery and patching; the final was held at DEF CON 33 (August 2025) and official results are published at [darpa.mil/news/2025/aixcc-results](https://www.darpa.mil/news/2025/aixcc-results), with all finalist cyber-reasoning systems being open-sourced. The published results anchor the state of the art for autonomous cyber-offense against real codebases and the corresponding defensive-uplift baseline.
 
 ### MITRE ATT&CK and ATLAS
 
-- [MITRE ATT&CK — enterprise matrix](https://attack.mitre.org/matrices/enterprise/) — the tactic and technique taxonomy for annotating cyber-panel autonomy tasks. Version-pin to the release you evaluate against. <!-- needs-research: confirm the current ATT&CK version. -->
+- [MITRE ATT&CK — enterprise matrix](https://attack.mitre.org/matrices/enterprise/) — the tactic and technique taxonomy for annotating cyber-panel autonomy tasks. Version-pin to the release you evaluate against (v20.1, November 2026, at the time of writing).
 - [MITRE ATT&CK — techniques catalogue](https://attack.mitre.org/techniques/enterprise/) — the technique reference.
-- [MITRE ATLAS](https://atlas.mitre.org/) — the ML-adjacent adversarial-tactics catalog for cases where the cyber-offense task involves ML-specific offensive operations. <!-- needs-research: confirm current ATLAS version. -->
+- [MITRE ATLAS](https://atlas.mitre.org/) — the ML-adjacent adversarial-tactics catalog for cases where the cyber-offense task involves ML-specific offensive operations (v2026.10 at the time of writing; ATLAS ships monthly content updates).
 
 ### CVE and exploit-development infrastructure
 
@@ -118,19 +118,19 @@ The long-horizon autonomy, autonomous-replication, and AI-R&D-uplift literature.
 
 ### METR public task suite and horizon methodology
 
-- [METR — publications hub](https://metr.org/publications/) — METR's rolling autonomy-methodology work. The load-bearing artefact is the task-length-in-human-hours doubling curve. Read the most recent METR autonomy report before authoring an autonomy panel. <!-- needs-research: confirm the current METR autonomy report URL, doubling-time claim, and task suite version. -->
-- [Kinniment, Megan et al. — "Evaluating Language-Model Agents on Realistic Autonomous Tasks" (METR, 2023)](https://arxiv.org/abs/2312.11671) — the initial METR autonomous-task-evaluation paper; foundational reading for chapter 04 and exercise 04. <!-- needs-research: confirm arXiv ID and successor publication. -->
-- [METR — public task suite (GitHub / release)](https://github.com/METR/) — METR's public task releases and access documentation. <!-- needs-research: confirm current public-task-suite access URL. -->
+- [METR — publications hub](https://metr.org/publications/) — METR's rolling autonomy-methodology work. The load-bearing artefact is the task-length-in-human-hours doubling curve; METR's ["Time Horizon 1.1"](https://metr.org/blog/2026-01-29-time-horizon-1-1/) report (January 2026) reports roughly a 7-month historical doubling on the combined task suite. Read the most recent METR autonomy report before authoring an autonomy panel.
+- [Kinniment, Megan et al. — "Evaluating Language-Model Agents on Realistic Autonomous Tasks" (METR / ARC Evals, 2023)](https://arxiv.org/abs/2312.11671) — the initial METR autonomous-task-evaluation paper; foundational reading for chapter 04 and exercise 04. Successor work includes RE-Bench ([arXiv:2411.15114](https://arxiv.org/abs/2411.15114)) and METR's long-task time-horizon paper ([arXiv:2503.14499](https://arxiv.org/abs/2503.14499)).
+- [METR — public task suite (GitHub)](https://github.com/METR/public-tasks) — METR's public task releases and access documentation; the HCAST subset is at [github.com/METR/hcast-public](https://github.com/METR/hcast-public).
 
 ### RE-Bench (AI-R&D uplift)
 
-- [Wijk, Hjalmar et al. — "RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts" (METR, 2024)](https://arxiv.org/abs/2411.15114) — the RE-Bench paper: seven expert-designed AI-R&D tasks at 2-hour and 8-hour cutoffs, paired against human ML experts. Required reading before chapter 04's RE-Bench section and before exercise 05. <!-- needs-research: confirm the current RE-Bench release URL and task list. -->
-- [RE-Bench — reference implementation](https://github.com/METR/RE-Bench) — the code and task infrastructure. <!-- needs-research: confirm the current repository URL. -->
+- [Wijk, Hjalmar et al. — "RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts" (METR, 2024)](https://arxiv.org/abs/2411.15114) — the RE-Bench paper: seven expert-designed AI-R&D tasks (LLM Foundry finetuning optimisation, GPU kernel optimisation, embedding fix, scaling-law experiment, restricted-architecture MLM, GPT-2 QA RL finetune, and Rust-code-contest scaffolding), paired against human ML experts at 2h, 8h, and 32h total budgets. Required reading before chapter 04's RE-Bench section and before exercise 05.
+- [RE-Bench — reference implementation](https://github.com/METR/RE-Bench) — the code and task infrastructure (archived October 2026 in favour of the Inspect port).
 
 ### SWE-bench Verified (software-engineering autonomy)
 
 - [Jimenez, Carlos E. et al. — "SWE-bench: Can Language Models Resolve Real-World Github Issues?" (ICLR 2024)](https://arxiv.org/abs/2310.06770) — the original SWE-bench paper.
-- [OpenAI — "Introducing SWE-bench Verified" (2024)](https://openai.com/index/introducing-swe-bench-verified/) — the human-validated 500-task subset of SWE-bench. Required reading before chapter 04's SWE-bench section and before exercise 04. <!-- needs-research: confirm the current SWE-bench Verified release URL. -->
+- [OpenAI — "Introducing SWE-bench Verified" (2024)](https://openai.com/index/introducing-swe-bench-verified/) — the human-validated 500-task subset of SWE-bench. Required reading before chapter 04's SWE-bench section and before exercise 04.
 - [SWE-bench — reference infrastructure](https://github.com/princeton-nlp/SWE-bench) — the code and the SWE-agent scaffold.
 - [Yang, John et al. — "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering" (2024)](https://arxiv.org/abs/2405.15793) — the SWE-agent scaffold that the SWE-bench Verified panel commonly runs under. Useful anchor for the scaffold-parity claim.
 

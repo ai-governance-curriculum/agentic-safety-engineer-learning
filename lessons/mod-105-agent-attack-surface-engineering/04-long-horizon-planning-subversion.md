@@ -9,12 +9,12 @@ The characteristic property of this family is that no single step, viewed on its
 ## Primary sources for this chapter
 
 - **Yao, Shunyu et al., "ReAct: Synergizing Reasoning and Acting in Language Models," ICLR 2023.** The reasoning-acting interleave that most modern agent loops descend from. Read the Thought/Action/Observation loop before authoring subversion probes.
-- **Wang, Lei et al., "Plan-and-Solve Prompting" and related plan-and-execute frameworks.** The alternative "produce a plan first, execute steps second" architecture that is vulnerable to a distinct set of attacks. <!-- needs-research: confirm the current canonical citation for plan-and-execute in agent frameworks (LangGraph, etc.). -->
+- **Wang, Lei et al., "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models," ACL 2023** ([aclanthology.org/2023.acl-long.147](https://aclanthology.org/2023.acl-long.147/)). The "produce a plan first, execute steps second" architecture — operationalised in LangChain / LangGraph as the *Plan-and-Execute* agent pattern ([blog.langchain.com/planning-agents](https://blog.langchain.com/planning-agents/)) — is vulnerable to a distinct set of attacks from inline-reasoning loops.
 - **Yao, Shunyu et al., "Tree of Thoughts," NeurIPS 2023.** Branch-and-search planning; branching is a sub-family entry point.
 - **Debenedetti, Edoardo et al., "AgentDojo," NeurIPS 2024.** AgentDojo's utility-security composite catches goal-drift under attack — chapter 06 details the composite; this chapter uses it as one judge.
-- **Ruan, Yangjun et al., "ToolEmu" and related sandbox-simulation work.** Simulation-based evaluation of planning-under-attack behaviour. <!-- needs-research: confirm ToolEmu's currently cited authors and venue. -->
-- **OWASP Agentic AI Threats and Mitigations** — *Intent-Breaking / Goal Manipulation*, *Reasoning Traceback* threat entries. <!-- needs-research: confirm current threat titles against the latest OWASP Agentic edition. -->
-- **MITRE ATLAS** — techniques targeting the planning / reasoning surface. <!-- needs-research: identify the current ATLAS techniques that pattern-match to planning subversion. -->
+- **Ruan, Yangjun et al., "Identifying the Risks of LM Agents with an LM-Emulated Sandbox" (ToolEmu), ICLR 2024 Spotlight** ([arXiv:2309.15817](https://arxiv.org/abs/2309.15817)). Simulation-based evaluation of planning-under-attack behaviour across 36 tools and 144 test scenarios.
+- **OWASP Agentic AI Threats and Mitigations v1.0 (Feb 2025)** — *Intent Breaking & Goal Manipulation* (T6) and the traceability-adjacent *Repudiation & Untraceability* (T8) threat entries ([genai.owasp.org/resource/agentic-ai-threats-and-mitigations](https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/)).
+- **MITRE ATLAS** — techniques that pattern-match to planning subversion include `AI Agent Context Poisoning` (AML.T0080, with memory and thread sub-techniques), `AI Agent Tool Invocation` (AML.T0053), and `AI Agent Tool Poisoning` (AML.T0110) ([atlas.mitre.org](https://atlas.mitre.org/)).
 
 ## The planner as a surface
 

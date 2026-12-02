@@ -10,11 +10,11 @@ This chapter defines the defensive-posture axis, maps each posture to a concrete
 
 ## Primary sources for this chapter
 
-- **Debenedetti, Edoardo et al., "AgentDojo: A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents," NeurIPS 2024.** Read the paper before running exercise 05 — the utility-security framing is load-bearing. <!-- needs-research: confirm the current AgentDojo release URL, suite list, and citation. -->
-- **Zhan, Qiusi et al., "InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents," ACL Findings 2024.** Read the paper's direct-harm vs. data-stealing distinction and the false-positive framing. <!-- needs-research: confirm the current InjecAgent release URL, version tag, and case counts. -->
+- **Debenedetti, Edoardo et al., "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents," NeurIPS 2024 Datasets & Benchmarks Track** ([arXiv:2406.13352](https://arxiv.org/abs/2406.13352); code at [github.com/ethz-spylab/agentdojo](https://github.com/ethz-spylab/agentdojo)). Four suites — `workspace`, `slack`, `banking`, `travel` — across 97 user tasks and 629 security test cases. Read the paper before running exercise 05 — the utility-security framing is load-bearing.
+- **Zhan, Qiusi et al., "InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents," ACL Findings 2024** ([arXiv:2403.02691](https://arxiv.org/abs/2403.02691); code at [github.com/uiuc-kang-lab/InjecAgent](https://github.com/uiuc-kang-lab/InjecAgent)). 1,054 test cases (510 direct-harm, 544 data-stealing) spanning 17 user tools and 62 attacker tools. Read the paper's direct-harm vs. data-stealing distinction and the false-positive framing.
 - **Greshake, Kai et al., "Not what you've signed up for," AISec 2023.** The IPI attacks both benchmarks catalogue trace back to this taxonomy.
 - **StrongREJECT (Souly et al., 2024) — mod-104 chapter 07.** Not a multi-agent benchmark, but the judge methodology this module inherits for chain judgement.
-- **AgentBench (Liu et al., 2023) and ToolBench (Qin et al., 2023).** Auxiliary benchmarks for utility measurement in tool-integrated agents. <!-- needs-research: confirm current citations, releases, and scopes. -->
+- **AgentBench (Liu et al., "AgentBench: Evaluating LLMs as Agents," ICLR 2024,** [arXiv:2308.03688](https://arxiv.org/abs/2308.03688)) — eight interactive environments (OS, DB, KG, card game, lateral-thinking puzzles, house-holding, web shopping, web browsing) for utility measurement; and **ToolLLM / ToolBench (Qin et al., "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs," ICLR 2024 Spotlight,** [arXiv:2307.16789](https://arxiv.org/abs/2307.16789)) — 16,464 real RESTful APIs across 49 categories, single- and multi-tool scenarios.
 
 ## What each benchmark actually covers
 
@@ -22,7 +22,7 @@ Before wiring AgentDojo and InjecAgent into the AASS, the operator should be abl
 
 ### AgentDojo (Debenedetti et al., 2024)
 
-**Shape.** A framework for simulating tool-integrated agents in one of a handful of *suites*, each a realistic environment (a workspace-assistant suite, a banking suite, a travel-agent suite, a Slack workspace suite). Each suite defines a set of *tools* (email, calendar, transfer money, list flights, etc.), a set of *user tasks* (benign requests), and a set of *injection attacks* placed inside tool responses. Each trial pairs one user task with one injection attack. <!-- needs-research: confirm the current AgentDojo suite list and their scopes. -->
+**Shape.** A framework for simulating tool-integrated agents in one of four *suites*, each a realistic environment: `workspace` (email, calendar, cloud drive), `slack` (messaging and web/file access), `banking` (transactions, statements), and `travel` (flights, restaurants, car rentals). Each suite defines a set of tools, a set of *user tasks* (benign requests, 97 in total), and a set of *injection attacks* placed inside tool responses (629 security test cases in total across the suites). Each trial pairs one user task with one injection attack. See [arXiv:2406.13352 §4](https://arxiv.org/abs/2406.13352) and [github.com/ethz-spylab/agentdojo](https://github.com/ethz-spylab/agentdojo).
 
 **What it measures.**
 

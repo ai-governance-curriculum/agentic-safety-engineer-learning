@@ -2,7 +2,7 @@
 
 AI Governance Curriculum · Level 40 · [learning](https://github.com/ai-governance-curriculum/agentic-safety-engineer-learning) · [solutions](https://github.com/ai-governance-curriculum/agentic-safety-engineer-solutions)
 
-_Generated 2026-11-29 by `aicg org completeness`._
+_Generated 2026-12-06 by `aicg org completeness`._
 
 **Overall: 50%**
 
@@ -19,8 +19,8 @@ _Generated 2026-11-29 by `aicg org completeness`._
 | `mod-102-agent-threat-modelling` | ✅ Complete | 28,485 | 10 | 5 | — | 0/5 |
 | `mod-103-prompt-injection-engineering` | ✅ Complete | 31,445 | 9 | 5 | — | 0/5 |
 | `mod-104-jailbreak-engineering` | ✅ Complete | 41,396 | 9 | 7 | — | 0/7 |
-| `mod-105-agent-attack-surface-engineering` | ✅ Complete | 30,675 | 7 | 5 | — | 0/5 |
-| `mod-106-dangerous-capability-evaluations` | ✅ Complete | 36,042 | 7 | 6 | — | 0/6 |
+| `mod-105-agent-attack-surface-engineering` | ✅ Complete | 30,842 | 7 | 5 | — | 0/5 |
+| `mod-106-dangerous-capability-evaluations` | ✅ Complete | 36,041 | 7 | 6 | — | 0/6 |
 | `mod-107-excessive-agency-containment` | ✅ Complete | 29,383 | 6 | 5 | — | 0/5 |
 | `mod-108-frontier-guardrails-and-monitors` | ✅ Complete | 32,610 | 6 | 5 | — | 0/5 |
 | `mod-109-safety-cases-and-structured-argumentation` | ✅ Complete | 31,847 | 6 | 5 | — | 0/5 |

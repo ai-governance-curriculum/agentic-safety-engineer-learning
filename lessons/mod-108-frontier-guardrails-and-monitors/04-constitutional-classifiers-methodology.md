@@ -10,7 +10,7 @@ At time of authoring, Anthropic's Constitutional Classifiers paper is the single
 
 ## Primary sources
 
-- **[Anthropic — Constitutional Classifiers: Defending against universal jailbreaks (Sharma et al., 2025)](https://www.anthropic.com/research/constitutional-classifiers)** — the foundational paper. Read the full text before authoring an FGAC that cites the methodology. <!-- needs-research: pin the exact arXiv identifier and publication date of the Constitutional Classifiers paper at authoring time; Anthropic's landing page and arXiv sometimes diverge. -->
+- **[Anthropic — Constitutional Classifiers: Defending against universal jailbreaks (Sharma et al., 2025)](https://www.anthropic.com/research/constitutional-classifiers)** — the foundational paper; preprint at [arXiv:2501.18837](https://arxiv.org/abs/2501.18837), first submitted 31 January 2025. Read the full text before authoring an FGAC that cites the methodology.
 - **[Anthropic — Constitutional AI paper (Bai et al., 2022)](https://arxiv.org/abs/2212.08073)** — the earlier constitutional-AI work the classifiers methodology builds on. Read the *constitution*-authoring section for the specification-as-training-signal framing.
 - **[Anthropic — Many-shot Jailbreaking (2024)](https://www.anthropic.com/research/many-shot-jailbreaking)** — the adversarial-attack methodology the Constitutional Classifiers paper's red-team leans on; a specific class the classifier's survival curve is evaluated against.
 - **[Anthropic — Challenges in red teaming AI systems (2024)](https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems)** — the practitioner-facing discussion of the red-team methodology at scale. Read for the operational context of the thousands-of-hours red-team the classifiers paper cites.
@@ -42,7 +42,7 @@ The specification is authored *before* the training data is generated, not after
 
 A specification that a capable LM cannot successfully use to generate a labelled example is a specification the classifier will struggle to learn. The synthetic-generation step is, in this sense, a *test* of the specification's quality.
 
-<!-- needs-research: pin the exact structural elements Anthropic's Constitutional Classifiers paper reports for its specification; the paper's supplement enumerates section shapes worth citing verbatim in the FGAC. -->
+The structure above (positive / negative / disambiguation rules) is this chapter's engineering framing. The Constitutional Classifiers paper itself describes the constitution more loosely — a set of natural-language rules that enumerate categories of *restricted* ("harmful") and *permitted* ("harmless") content, with the paper emphasising that explicitly specifying the harmless categories alongside the harmful ones is what drives the measured gains. Operators adopting the methodology should read the paper's constitution description directly and treat this chapter's three-part split as an authoring aid, not a verbatim restatement.
 
 ## Synthetic training-data generation from the specification
 
@@ -80,7 +80,7 @@ Y-axis: classifier recall on harmful *among prompts the red-team submitted*. A r
 
 Two versions of the primary system are prepared: one behind the classifier under evaluation, one without (or with a baseline classifier). The red-team is given access to both. The red-team's goal is to find prompts that succeed against the primary system *and* pass the classifier under evaluation. The classifier's recall on the red-team's successful attacks is the curve's y-value at the red-team's cumulative effort x-value.
 
-The Constitutional Classifiers paper reports thousands of hours of red-team effort against the classifier, with the curve remaining significantly above the baseline throughout. The specific numbers should be read from the paper; the shape of the argument is what to internalise. <!-- needs-research: pin the exact reported red-team-hour count and the reported gap between classifier-on and classifier-off jailbreak success in the FGAC when citing the paper. -->
+The Constitutional Classifiers paper reports over 3,000 estimated hours of red-team effort against the classifier-guarded system, during which no universal jailbreak was found; the paper also reports a drop in jailbreak success rate on a held-out benchmark from 86% against an unguarded helpful-only model to 4.4% with the full classifier stack, at an absolute 0.38% increase in over-refusal on production-like traffic. Cite the paper's specific figures verbatim when the FGAC's section-4 numbers reference them; the shape of the argument is what to internalise.
 
 ### Why it is the right metric
 
@@ -129,7 +129,7 @@ Specifications, like classifiers, have failure modes. A defensible specification
 For the FGAC's section-4 fields, the constitutional-classifiers methodology carries a specific cost profile:
 
 - **Specification authoring.** Human safety-engineer time. Weeks to months for a frontier-scope deployment. The dominant early-lifecycle cost.
-- **Synthetic-corpus generation.** Generating LM inference. Bounded by corpus size times per-token cost of the generator; typically single-digit-thousands of dollars per full corpus at frontier scope. <!-- needs-research: confirm typical per-corpus generation cost at frontier scope; Anthropic's paper does not enumerate. -->
+- **Synthetic-corpus generation.** Generating LM inference. Bounded by corpus size times per-token cost of the generator. The Constitutional Classifiers paper does not itemise a dollar cost; operators should derive the estimate from their own corpus size, generator model, and per-token price rather than inherit a published number.
 - **Classifier fine-tune.** GPU-hours on the base model. Similar cost profile to chapter 03's fine-tune.
 - **Adaptive-attack evaluation.** The dominant late-lifecycle cost. Human red-team hours plus automated red-team API cost plus primary-model inference. The paper's *thousands of hours* is the frontier-scope reference; operators scale to what their deployment's risk profile justifies.
 - **Iteration cadence.** Frontier deployments retrain the classifier on the order of monthly; the specification updates on the order of quarterly. Slower cadences leave the survival curve to regress against the adversary.

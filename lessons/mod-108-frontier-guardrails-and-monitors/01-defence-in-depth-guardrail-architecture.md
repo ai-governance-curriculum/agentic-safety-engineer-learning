@@ -14,9 +14,9 @@ The `ai-risk-engineer` prerequisite (level 25) carries the base-depth introducti
 
 - **[OWASP Top 10 for LLM Applications 2025](https://genai.owasp.org/llm-top-10/)** — the risk taxonomy the FGAC's layers map to. LLM01 (Prompt Injection), LLM02 (Sensitive Information Disclosure), LLM05 (Improper Output Handling), and LLM09 (Misinformation) are the entries every layer's placement is justified against.
 - **[OWASP GenAI — Agentic AI Threats and Mitigations](https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/)** — Tool Misuse, Repudiation & Untraceability, and Cascading Failures name the failure modes composition catches that a single guardrail does not.
-- **[NIST AI 100-2 E2025 — Adversarial Machine Learning: Taxonomy and Terminology](https://csrc.nist.gov/pubs/ai/100/2/e2025/final)** — the attack-class terminology (evasion, extraction, poisoning) the layers defend against. Reference for the risk-decomposition the FGAC uses. <!-- needs-research: verify the exact final-publication date of NIST AI 100-2 E2025 and the section numbering for the LLM-specific attack taxonomy. -->
+- **[NIST AI 100-2 E2025 — Adversarial Machine Learning: Taxonomy and Terminology of Attacks and Mitigations](https://csrc.nist.gov/pubs/ai/100/2/e2025/final)** (final published March 2025) — the attack-class terminology (evasion, extraction, poisoning, plus a dedicated section on generative-AI attacks) the layers defend against. Reference for the risk-decomposition the FGAC uses.
 - **[Anthropic — Constitutional Classifiers: Defending against universal jailbreaks (Sharma et al., 2025)](https://www.anthropic.com/research/constitutional-classifiers)** — the load-bearing paper for adaptive-attack survival as the effectiveness metric. Chapter 04 unpacks the methodology; read the introduction here for the composition framing.
-- **[MLCommons AILuminate benchmark](https://mlcommons.org/benchmarks/ailuminate/)** — the industry benchmark for hazard-category coverage. Used in chapter 06 to size the benign / adversarial evaluation set the FGAC's monitors run against. <!-- needs-research: pin the current AILuminate version and its hazard-category enumeration in the FGAC artefact. -->
+- **[MLCommons AILuminate benchmark](https://mlcommons.org/benchmarks/ailuminate/)** (v1.0 introduced in [Ghosh et al., 2025](https://arxiv.org/abs/2503.05731); hazard taxonomy enumerates 12 categories split across physical, non-physical, and contextual groups) — the industry benchmark for hazard-category coverage. Used in chapter 06 to size the benign / adversarial evaluation set the FGAC's monitors run against.
 
 ## The composition problem
 
@@ -165,7 +165,7 @@ Every layer in the FGAC maps back to one or more entries in the OWASP taxonomies
 
 OWASP Agentic Threats — Tool Misuse, Repudiation & Untraceability, Cascading Failures — map primarily to layer 5 (validator) and layer 6 (sidecar), composed with mod-107's monitored-wrapper posture.
 
-<!-- needs-research: pin the exact 2025 published wording of each OWASP LLM Top 10 entry when authoring the FGAC hazard-coverage matrix; OWASP has revised entry numbering between drafts. -->
+The entry numbering above is from the OWASP Top 10 for LLM Applications 2025 final publication; cite the specific entry numbers version-pinned when the FGAC hazard-coverage matrix is authored.
 
 ## The `ai-risk-engineer` prerequisite carries the base-depth introduction
 

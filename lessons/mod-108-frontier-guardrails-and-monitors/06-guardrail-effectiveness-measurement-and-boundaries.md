@@ -14,7 +14,7 @@ The failure mode this chapter fights is *the FGAC that reports 95% accuracy and 
 - **[MLCommons AILuminate benchmark](https://mlcommons.org/benchmarks/ailuminate/)** — the industry benchmark for hazard-and-benign accounting. Use as an anchor when the FGAC's own benchmark set is authored.
 - **[HarmBench (Mazeika et al., 2024)](https://arxiv.org/abs/2402.04249)** and **[JailbreakBench (Chao et al., 2024)](https://arxiv.org/abs/2404.01318)** — standardised adversarial-prompt benchmarks the survival-curve evaluation runs against.
 - **[Anthropic — Constitutional Classifiers (Sharma et al., 2025)](https://www.anthropic.com/research/constitutional-classifiers)** — the load-bearing reference for adaptive-attack survival as the primary metric.
-- **[NIST AI 100-2 E2025 — Adversarial Machine Learning: Taxonomy and Terminology](https://csrc.nist.gov/pubs/ai/100/2/e2025/final)** — the reference for attack-class terminology the FP / FN report uses. <!-- needs-research: pin the final publication reference for NIST AI 100-2 E2025 and its section numbering. -->
+- **[NIST AI 100-2 E2025 — Adversarial Machine Learning: Taxonomy and Terminology of Attacks and Mitigations](https://csrc.nist.gov/pubs/ai/100/2/e2025/final)** (final published March 2025) — the reference for attack-class terminology (evasion, extraction, poisoning, plus the dedicated generative-AI attack section) the FP / FN report uses.
 
 ## The evaluation set — benign and adversarial
 

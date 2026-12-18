@@ -58,7 +58,7 @@ Fine-tuning a safety classifier requires the classifier to see harmful examples.
 
 Storage of harmful examples is under the operator's data-handling policy: retention limits, access controls, encryption at rest, tamper-evident logging of who has read what. mod-111 owns the storage discipline; this module consumes it.
 
-<!-- needs-research: verify the current recommended handling posture for harmful-example corpora in Anthropic's published training-data discussion for the Constitutional Classifiers work, and cite it here at authoring time. -->
+Anthropic's Constitutional Classifiers work ([Sharma et al., 2025](https://arxiv.org/abs/2501.18837)) takes the extreme-case posture here: its training pipeline is driven almost entirely by *synthetic* generation from the constitution rather than by curated human-authored harmful prompts, which lets the team expand classifier coverage without producing or accumulating large stores of actual harmful content. The methodology detail is in chapter 04.
 
 ### Synthetic augmentation
 

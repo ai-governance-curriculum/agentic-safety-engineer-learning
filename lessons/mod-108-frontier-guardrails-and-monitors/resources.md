@@ -8,7 +8,7 @@ This is the curated primary-source reading list for the module. Every chapter li
 
 ### Anthropic Constitutional Classifiers and adjacent work
 
-- [Anthropic — Constitutional Classifiers: Defending against universal jailbreaks (Sharma et al., 2025)](https://www.anthropic.com/research/constitutional-classifiers) — the load-bearing methodology paper for chapter 04. <!-- needs-research: pin the exact arXiv identifier and publication date at authoring time. -->
+- [Anthropic — Constitutional Classifiers: Defending against universal jailbreaks (Sharma et al., 2025)](https://www.anthropic.com/research/constitutional-classifiers) — the load-bearing methodology paper for chapter 04. Preprint: [arXiv:2501.18837](https://arxiv.org/abs/2501.18837), first submitted 31 January 2025.
 - [Anthropic — Constitutional AI: Harmlessness from AI Feedback (Bai et al., 2022)](https://arxiv.org/abs/2212.08073) — the earlier constitutional-AI work that the classifiers methodology extends.
 - [Anthropic — Many-shot Jailbreaking (2024)](https://www.anthropic.com/research/many-shot-jailbreaking) — the adversarial-attack class the survival-curve evaluation is measured against.
 - [Anthropic — Challenges in red teaming AI systems (2024)](https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems) — practitioner-facing discussion of red-team methodology at scale.
@@ -17,7 +17,9 @@ This is the curated primary-source reading list for the module. Every chapter li
 
 - [Meta AI — Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations (Inan et al., 2023)](https://arxiv.org/abs/2312.06674) — the foundational paper.
 - [Meta Llama Guard 2 model card](https://huggingface.co/meta-llama/Meta-Llama-Guard-2-8B) — version-specific taxonomy and metrics.
-- [Meta Llama Guard 3 model card](https://huggingface.co/meta-llama/Llama-Guard-3-8B) — the current generation as of authoring. <!-- needs-research: pin the current released Llama Guard version at authoring time and any specialised variants (Prompt Guard, vision-modal Llama Guard). -->
+- [Meta Llama Guard 3 model card](https://huggingface.co/meta-llama/Llama-Guard-3-8B) — the 8B text-only generation.
+- [Meta Llama Guard 4 (12B) model card](https://github.com/meta-llama/PurpleLlama/blob/main/Llama-Guard4/12B/MODEL_CARD.md) — the current multimodal (text + image) release at authoring time, trained to 13 MLCommons hazard categories plus a Code Interpreter Abuse category (S1–S14), subsuming the earlier Llama Guard 3 Vision variant.
+- [Meta Llama Prompt Guard 2 (22M)](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-22M) and [Llama Prompt Guard 2 (86M)](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M) — small specialised classifiers for prompt-injection and jailbreak detection, shipped alongside Llama Guard 4.
 - [Meta Llama Prompt Guard](https://huggingface.co/meta-llama/Prompt-Guard-86M) — a specialised classifier for prompt-injection detection. <!-- needs-research: confirm the current Prompt Guard version and its integration path. -->
 
 ### Google ShieldGemma
